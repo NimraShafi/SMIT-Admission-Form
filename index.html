@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saylani Mass IT Training Admission Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Saylani Mass IT Training Admission Form</h1>
+      <form id="admissionForm">
+        <label>Full Name *</label>
+        <input type="text" id="fullName" placeholder="Enter Your Name" required />
+
+        <label>Email *</label>
+        <input type="email" id="email" placeholder="Enter Your Email" required />
+
+        <label>Phone *</label>
+        <input
+          type="tel"
+          id="phone"
+          required
+          pattern="[0-9]{10,13}"
+          placeholder="03XXXXXXXXX"
+        />
+
+        <div class="select">
+          <div class="selected" id="course">Choose course</div>
+          <div class="options">
+            <div>Web Development</div>
+            <div>Graphic Design</div>
+            <div>UI/UX Design</div>
+          </div>
+        </div>
+
+        <button type="submit">Submit Application</button>
+      </form>
+
+      <p id="message"></p>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
